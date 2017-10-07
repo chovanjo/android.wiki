@@ -7,4 +7,4 @@ Odin mode, also known as Download mode, is a mode for SAMSUNG only. It is a stat
 * Press Volume Up to enter the main screen of download mode.
 
 ## How to exit Download Mode
-* Press Power button and hold it for a few seconds
+* Press Power button and hold it for a few seconds.
