@@ -5,4 +5,5 @@ In Android, recovery refers to the dedicated, bootable partition that has the re
 ## How to enter Recovery Mode
 
 ## How to exit Recovery Mode
-* Press Power button and hold it for a few seconds.
+* Option 1: Press Power button and hold it for a few seconds.
+* Option 1: Select Reboot system now from the menu.
