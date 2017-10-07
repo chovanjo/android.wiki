@@ -2,4 +2,4 @@
 + [How to enter Samsung Galaxy S3 i9300 Recovery Mode](https://github.com/chovanj/Android/wiki/Samsung-Galaxy-S3-i9300-Recovery-Mode)
 + [How to use Odin flash tool](https://github.com/chovanj/Android/wiki/Odin-flash-tool)
 + [How to download an Official version of Samsung firmware](https://github.com/chovanj/Android/wiki/Official-version-of-Samsung-firmware-for-your-mobile)
-+ [How to resolve Android boot loop](https://github.com/chovanj/Android/wiki/How-to-resolve-Android-boot-loop)
++ [How to resolve Android boot loop issue](https://github.com/chovanj/Android/wiki/How-to-resolve-Android-boot-loop)
