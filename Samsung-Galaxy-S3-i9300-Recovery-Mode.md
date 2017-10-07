@@ -5,3 +5,4 @@ In Android, recovery refers to the dedicated, bootable partition that has the re
 ## How to enter Download Mode
 
 ## How to exit Download Mode
+* Press Power button and hold it for a few seconds.
