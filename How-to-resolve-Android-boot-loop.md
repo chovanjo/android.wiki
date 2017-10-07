@@ -1,1 +1,6 @@
-If booting after the installation takes too long you might be in so called LOOP, but don't panic. Just enter recovery mode. You can get to recovery mode the same way you get to download mode, but this time don't hold Volume Down, but Volume Up. From the menu choose wipe data/factory reset and confirm it. Then choose reboot system now and the issue should be resolved.
+Most of you might have experienced this while rooting, updating or flashing your Samsung Galaxy Smartphone, the Android Boot Loop. This is a common Android firmware glitch which throws your phone into endless boot loop.
+
+## How to fix boot loop issue
+1. [Enter recovery mode](https://github.com/chovanj/Android/wiki/Samsung-Galaxy-S3-i9300-Recovery-Mode).
+2. Select from the menu "wipe data/factory reset" and confirm.
+3. Select from the menu "reboot system now" and confirm.
